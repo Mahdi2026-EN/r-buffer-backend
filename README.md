@@ -329,20 +329,6 @@ The project can continue evolving through improvements such as:
 
 ---
 
-## Author
-
-**Mahdi Jalali**
-
-GitHub: [@Mahdi2026-EN](https://github.com/Mahdi2026-EN)
-
----
-
-## License
-
-Please refer to the repository's license information for usage, modification, and distribution terms.
-
----
-
 <p align="center">
   <strong>R-Buffer Backend</strong><br>
   Built with a focus on security, reliability, and maintainability.
